@@ -14,7 +14,7 @@ A high-performance, thread-safe logging library for Go microservices built on to
 ## Installation
 
 ```bash
-go get github.com/yourorg/loglib
+go get github.com/rajputankit22/Zapify
 ```
 
 ## Quick Start
@@ -23,7 +23,7 @@ go get github.com/yourorg/loglib
 package main
 
 import (
-    "github.com/yourorg/loglib"
+    "github.com/rajputankit22/Zapify"
 )
 
 func main() {

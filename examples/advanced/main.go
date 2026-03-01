@@ -5,7 +5,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/yourorg/loglib"
+	loglib "github.com/rajputankit22/Zapify"
 )
 
 func main() {
@@ -16,7 +16,7 @@ func main() {
 		MaskLength: 2,
 		OutputPaths: []string{
 			"stdout",
-			"logs/application.log",
+			"app.log",
 		},
 		ExcludedFields: []string{
 			"admin_password", // This field won't be masked even though it contains "password"
@@ -116,7 +116,7 @@ func simulateMicroservice(logger *loglib.Logger) {
 		"amount":      99.99,
 		"currency":    "USD",
 		"credit_card": "4532-1234-5678-9010", // Masked
-		"cvv":         "123",                  // Masked
+		"cvv":         "123",                 // Masked
 	})
 
 	// Auth service (same request_id)

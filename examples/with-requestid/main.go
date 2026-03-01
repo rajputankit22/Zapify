@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/yourorg/loglib"
+	loglib "github.com/rajputankit22/Zapify"
 )
 
 func main() {
@@ -70,16 +70,10 @@ func main() {
 		"token": "abc123def456", // Will be masked
 	})
 
-	fmt.Println("\n=== Example 5: Comparison - With vs Without Request ID ===")
+	fmt.Println("\n=== Example 5: Request ID as First Field ===")
 
-	// Old way (no request_id enforcement)
-	logger.Info("Old style log", map[string]interface{}{
-		"request_id": "req-012", // request_id is just another field
-		"action":     "test",
-	})
-
-	// New way (request_id is COMPULSORY and FIRST)
-	logger.Info("req-012", "New style log", map[string]interface{}{
+	// request_id is COMPULSORY and always appears FIRST
+	logger.Info("req-012", "Style log with request ID", map[string]interface{}{
 		"action": "test",
 	})
 
