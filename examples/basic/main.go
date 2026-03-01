@@ -1,7 +1,7 @@
 package main
 
 import (
-	"github.com/yourorg/loglib"
+	loglib "github.com/rajputankit22/Zapify"
 )
 
 func main() {

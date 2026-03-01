@@ -50,7 +50,7 @@ func Init(config Config) (*Logger, error) {
 			},
 		}
 
-		zapLogger, err := zapConfig.Build(zap.AddCallerSkip(1))
+		zapLogger, err := zapConfig.Build(zap.AddCallerSkip(2))
 		if err != nil {
 			initErr = err
 			return

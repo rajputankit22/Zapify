@@ -1,4 +1,4 @@
-module github.com/yourorg/loglib
+module github.com/rajputankit22/Zapify
 
 go 1.21
 
